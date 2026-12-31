@@ -10,7 +10,7 @@
       "media/03-research.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/cover-B-gameplay.png",
     "author": [
       {
         "name": "Fortis",
@@ -23,7 +23,8 @@
     "xmb9p": {
       "version": "0.0.1",
       "file_name": "downloads/com.fortis.reactor.release.0.0.1.rpk",
-      "versionCode": 16
+      "versionCode": 1,
+      "sha256": "c6f1f34961b91851498870d4414051a7baa9470673b4dc8aacbd2d497f5620f1"
     }
   },
   "ext": {
@@ -39,6 +40,9 @@
           "id": "kern"
         }
       ]
+    },
+    "resourceCryptoV2": {
+      "xmb9p": "c6f1f34961b91851498870d4414051a7baa9470673b4dc8aacbd2d497f5620f1"
     }
   }
 }
