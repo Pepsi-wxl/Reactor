@@ -1,0 +1,44 @@
+{
+  "item": {
+    "id": "com.fortis.reactor",
+    "restype": "quick_app",
+    "name": "能源大亨",
+    "description": "《能源大亨》是一款像素风模拟经营与放置类游戏。在属于你的群岛上，从建造第一台风力发电机开始，逐步发展能源产业，研究先进科技，升级发电设施，解锁更多岛屿，打造庞大的能源帝国！",
+    "preview": [
+      "media/01-island.png",
+      "media/02-build.png",
+      "media/03-research.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "Fortis",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "0.0.1",
+      "file_name": "downloads/com.fortis.reactor.release.0.0.1.rpk",
+      "versionCode": 16
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
